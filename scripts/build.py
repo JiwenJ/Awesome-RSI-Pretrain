@@ -148,8 +148,9 @@ def topic_table(rows):
         for r in rows:
             if r["topic"] == topic and r["highlight"]:
                 url = html.escape(r["url"], quote=True)
-                name = html.escape(r["highlight"])
-                selected.append(f'<a href="{url}">{name}</a>&nbsp;<sub>{r["date"]}</sub>')
+                name = html.escape(r["highlight"]).replace(" ", "&nbsp;")
+                date = r["date"].replace("-", "&#8209;")
+                selected.append(f'<a href="{url}">{name}</a>&nbsp;<sub>{date}</sub>')
         if selected:
             badge = f"https://img.shields.io/badge/{quote(topic)}-{color}?style=flat-square"
             lines.extend([
@@ -224,7 +225,7 @@ Start with [No Second Run](https://arxiv.org/abs/2611.10719) for a frontier trai
         for key, entries in dates.items():
             if not key.startswith(year):
                 continue
-            lines = [f"#### {month_name(key)}", "", "| Date | Track | Title | Summary |", "| :---: | :--- | :--- | :--- |"]
+            lines = [f"#### {month_name(key)}", "", "| Date&nbsp;of&nbsp;entry | Track | Title | Summary |", "| :---: | :--- | :--- | :--- |"]
             for r in entries:
                 lines.append(f'| {r["date"]} | {label(r)} | {paper_links(r)} | {md(r["summary"])} |')
             output.append("\n".join(lines))
@@ -254,7 +255,7 @@ def build_venues(papers):
         anchor = group.lower().replace(" ", "-")
         lines.append(f"- [{group}](#{anchor}) ({len(groups[group])})")
     for group in sorted(groups):
-        lines.extend(["", f"## {group}", "", "| arXiv v1 | Paper | Topic | Links |", "| :---: | :--- | :--- | :--- |"])
+        lines.extend(["", f"## {group}", "", "| arXiv&nbsp;v1&nbsp;date | Paper | Topic | Links |", "| :---: | :--- | :--- | :--- |"])
         for r in groups[group]:
             title = md(r["venue_title"] or r["title"])
             links = [link("Venue", r["venue_url"])]

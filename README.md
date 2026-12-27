@@ -28,51 +28,51 @@ Papers, code and technical blogs on **recursive self-improvement (RSI)** in **la
   <tbody>
     <tr>
       <td align="center" valign="middle"><img src="https://img.shields.io/badge/Frontier%20runs-225A6B?style=flat-square" alt="Frontier runs" align="middle"></td>
-      <td align="left" valign="middle"><a href="https://www.primeintellect.ai/pretraining">INTELLECT-5-mini</a>&nbsp;<sub>2026-12-22</sub> · <a href="https://www.anthropic.com/research/ai-changing-ai-research">Anthropic</a>&nbsp;<sub>2026-12-21</sub> · <a href="https://aiorang.com/article/kWmOhBG.html">801 解读</a>&nbsp;<sub>2026-11-13</sub> · <a href="https://arxiv.org/abs/2611.10719">No Second Run</a>&nbsp;<sub>2026-11-07</sub></td>
+      <td align="left" valign="middle"><a href="https://www.primeintellect.ai/pretraining">INTELLECT-5-mini</a>&nbsp;<sub>2026&#8209;12&#8209;22</sub> · <a href="https://www.anthropic.com/research/ai-changing-ai-research">Anthropic</a>&nbsp;<sub>2026&#8209;12&#8209;21</sub> · <a href="https://aiorang.com/article/kWmOhBG.html">801&nbsp;解读</a>&nbsp;<sub>2026&#8209;11&#8209;13</sub> · <a href="https://arxiv.org/abs/2611.10719">No&nbsp;Second&nbsp;Run</a>&nbsp;<sub>2026&#8209;11&#8209;07</sub></td>
     </tr>
     <tr>
       <td align="center" valign="middle"><img src="https://img.shields.io/badge/Research%20agents-3D6FB6?style=flat-square" alt="Research agents" align="middle"></td>
-      <td align="left" valign="middle"><a href="https://arxiv.org/abs/2610.23344">LM2LM</a>&nbsp;<sub>2026-10-16</sub> · <a href="https://arxiv.org/abs/2609.26457">AIDE²</a>&nbsp;<sub>2026-09-22</sub> · <a href="https://arxiv.org/abs/2603.29640">ASI-Evolve</a>&nbsp;<sub>2026-03-31</sub> · <a href="https://arxiv.org/abs/2603.23420">Bilevel Autoresearch</a>&nbsp;<sub>2026-03-24</sub> · <a href="https://github.com/karpathy/autoresearch">autoresearch</a>&nbsp;<sub>2026-03-06</sub> · <a href="https://arxiv.org/abs/2601.14525">Execution-grounded research</a>&nbsp;<sub>2026-01-20</sub></td>
+      <td align="left" valign="middle"><a href="https://arxiv.org/abs/2610.23344">LM2LM</a>&nbsp;<sub>2026&#8209;10&#8209;16</sub> · <a href="https://arxiv.org/abs/2609.26457">AIDE²</a>&nbsp;<sub>2026&#8209;09&#8209;22</sub> · <a href="https://arxiv.org/abs/2603.29640">ASI-Evolve</a>&nbsp;<sub>2026&#8209;03&#8209;31</sub> · <a href="https://arxiv.org/abs/2603.23420">Bilevel&nbsp;Autoresearch</a>&nbsp;<sub>2026&#8209;03&#8209;24</sub> · <a href="https://github.com/karpathy/autoresearch">autoresearch</a>&nbsp;<sub>2026&#8209;03&#8209;06</sub> · <a href="https://arxiv.org/abs/2601.14525">Execution-grounded&nbsp;research</a>&nbsp;<sub>2026&#8209;01&#8209;20</sub></td>
     </tr>
     <tr>
       <td align="center" valign="middle"><img src="https://img.shields.io/badge/Benchmarks-6750A4?style=flat-square" alt="Benchmarks" align="middle"></td>
-      <td align="left" valign="middle"><a href="https://arxiv.org/abs/2612.17333">Mini-Frontier-Lab</a>&nbsp;<sub>2026-12-10</sub> · <a href="https://pretrainbench.org/blog/can-agents-automate-pretraining/">PreTrainBench</a>&nbsp;<sub>2026-12</sub> · <a href="https://arxiv.org/abs/2610.35866">Auto-Research Arena</a>&nbsp;<sub>2026-10-26</sub> · <a href="https://intology.ai/blog/nanogpt-bench">NanoGPT-Bench</a>&nbsp;<sub>2026-05-19</sub></td>
+      <td align="left" valign="middle"><a href="https://arxiv.org/abs/2612.17333">Mini-Frontier-Lab</a>&nbsp;<sub>2026&#8209;12&#8209;10</sub> · <a href="https://pretrainbench.org/blog/can-agents-automate-pretraining/">PreTrainBench</a>&nbsp;<sub>2026&#8209;12</sub> · <a href="https://arxiv.org/abs/2610.35866">Auto-Research&nbsp;Arena</a>&nbsp;<sub>2026&#8209;10&#8209;26</sub> · <a href="https://intology.ai/blog/nanogpt-bench">NanoGPT-Bench</a>&nbsp;<sub>2026&#8209;05&#8209;19</sub></td>
     </tr>
     <tr>
       <td align="center" valign="middle"><img src="https://img.shields.io/badge/Data%20selection-087E76?style=flat-square" alt="Data selection" align="middle"></td>
-      <td align="left" valign="middle"><a href="https://arxiv.org/abs/2611.32294">DAiSy</a>&nbsp;<sub>2026-11-24</sub> · <a href="https://arxiv.org/abs/2609.19754">AutoData</a>&nbsp;<sub>2026-09-17</sub> · <a href="https://arxiv.org/abs/2607.24717">DataOrchestra</a>&nbsp;<sub>2026-07-27</sub> · <a href="https://arxiv.org/abs/2602.05400">OPUS</a>&nbsp;<sub>2026-02-05</sub></td>
+      <td align="left" valign="middle"><a href="https://arxiv.org/abs/2611.32294">DAiSy</a>&nbsp;<sub>2026&#8209;11&#8209;24</sub> · <a href="https://arxiv.org/abs/2609.19754">AutoData</a>&nbsp;<sub>2026&#8209;09&#8209;17</sub> · <a href="https://arxiv.org/abs/2607.24717">DataOrchestra</a>&nbsp;<sub>2026&#8209;07&#8209;27</sub> · <a href="https://arxiv.org/abs/2602.05400">OPUS</a>&nbsp;<sub>2026&#8209;02&#8209;05</sub></td>
     </tr>
     <tr>
       <td align="center" valign="middle"><img src="https://img.shields.io/badge/Data%20mixtures-287754?style=flat-square" alt="Data mixtures" align="middle"></td>
-      <td align="left" valign="middle"><a href="https://huggingfacem4-vlm-data-autoresearch.hf.space/">VLM data search</a>&nbsp;<sub>2026-08-26</sub> · <a href="https://arxiv.org/abs/2507.15640">Data Mixing Agent</a>&nbsp;<sub>2026-07</sub> · <a href="https://arxiv.org/abs/2606.18663">RegMix-D</a>&nbsp;<sub>2026-06-17</sub> · <a href="https://arxiv.org/abs/2605.15220">OP-Mix</a>&nbsp;<sub>2026-05-13</sub></td>
+      <td align="left" valign="middle"><a href="https://huggingfacem4-vlm-data-autoresearch.hf.space/">VLM&nbsp;data&nbsp;search</a>&nbsp;<sub>2026&#8209;08&#8209;26</sub> · <a href="https://arxiv.org/abs/2507.15640">Data&nbsp;Mixing&nbsp;Agent</a>&nbsp;<sub>2026&#8209;07</sub> · <a href="https://arxiv.org/abs/2606.18663">RegMix-D</a>&nbsp;<sub>2026&#8209;06&#8209;17</sub> · <a href="https://arxiv.org/abs/2605.15220">OP-Mix</a>&nbsp;<sub>2026&#8209;05&#8209;13</sub></td>
     </tr>
     <tr>
       <td align="center" valign="middle"><img src="https://img.shields.io/badge/Synthetic%20data-61752F?style=flat-square" alt="Synthetic data" align="middle"></td>
-      <td align="left" valign="middle"><a href="https://arxiv.org/abs/2610.24970">PRECOCIAL</a>&nbsp;<sub>2026-10-18</sub> · <a href="https://aclanthology.org/2026.babylm-main.55/">BabyLM feedback</a>&nbsp;<sub>2026-10</sub> · <a href="https://arxiv.org/abs/2609.30063">Self-play pretraining</a>&nbsp;<sub>2026-09-24</sub></td>
+      <td align="left" valign="middle"><a href="https://arxiv.org/abs/2610.24970">PRECOCIAL</a>&nbsp;<sub>2026&#8209;10&#8209;18</sub> · <a href="https://aclanthology.org/2026.babylm-main.55/">BabyLM&nbsp;feedback</a>&nbsp;<sub>2026&#8209;10</sub> · <a href="https://arxiv.org/abs/2609.30063">Self-play&nbsp;pretraining</a>&nbsp;<sub>2026&#8209;09&#8209;24</sub></td>
     </tr>
     <tr>
       <td align="center" valign="middle"><img src="https://img.shields.io/badge/Architectures-7E4267?style=flat-square" alt="Architectures" align="middle"></td>
-      <td align="left" valign="middle"><a href="https://arxiv.org/abs/2610.28887">Linear attention</a>&nbsp;<sub>2026-10-20</sub> · <a href="https://chang-han-chen.github.io/blog/moe-speedrun-scaling/">MoE autoresearch</a>&nbsp;<sub>2026-06-11</sub> · <a href="https://arxiv.org/abs/2605.15871">AIRA</a>&nbsp;<sub>2026-05-15</sub> · <a href="https://github.com/karpathy/nanochat/commit/a825e63f81e62e2e9fd38655e9b2e39417620545">nanochat round 2</a>&nbsp;<sub>2026-03-14</sub></td>
+      <td align="left" valign="middle"><a href="https://arxiv.org/abs/2610.28887">Linear&nbsp;attention</a>&nbsp;<sub>2026&#8209;10&#8209;20</sub> · <a href="https://chang-han-chen.github.io/blog/moe-speedrun-scaling/">MoE&nbsp;autoresearch</a>&nbsp;<sub>2026&#8209;06&#8209;11</sub> · <a href="https://arxiv.org/abs/2605.15871">AIRA</a>&nbsp;<sub>2026&#8209;05&#8209;15</sub> · <a href="https://github.com/karpathy/nanochat/commit/a825e63f81e62e2e9fd38655e9b2e39417620545">nanochat&nbsp;round&nbsp;2</a>&nbsp;<sub>2026&#8209;03&#8209;14</sub></td>
     </tr>
     <tr>
       <td align="center" valign="middle"><img src="https://img.shields.io/badge/Optimizers-905321?style=flat-square" alt="Optimizers" align="middle"></td>
-      <td align="left" valign="middle"><a href="https://arxiv.org/abs/2610.32026">RSI-Opt</a>&nbsp;<sub>2026-10-23</sub> · <a href="https://www.primeintellect.ai/blog/measuring-autonomous-research">NanoGPT optimizers</a>&nbsp;<sub>2026-08-15</sub> · <a href="https://arxiv.org/abs/2607.20486">OPTScientist</a>&nbsp;<sub>2026-06-02</sub> · <a href="https://arxiv.org/abs/2602.19142">Celo2</a>&nbsp;<sub>2026-02-22</sub></td>
+      <td align="left" valign="middle"><a href="https://arxiv.org/abs/2610.32026">RSI-Opt</a>&nbsp;<sub>2026&#8209;10&#8209;23</sub> · <a href="https://www.primeintellect.ai/blog/measuring-autonomous-research">NanoGPT&nbsp;optimizers</a>&nbsp;<sub>2026&#8209;08&#8209;15</sub> · <a href="https://arxiv.org/abs/2607.20486">OPTScientist</a>&nbsp;<sub>2026&#8209;06&#8209;02</sub> · <a href="https://arxiv.org/abs/2602.19142">Celo2</a>&nbsp;<sub>2026&#8209;02&#8209;22</sub></td>
     </tr>
     <tr>
       <td align="center" valign="middle"><img src="https://img.shields.io/badge/Training%20systems-425D81?style=flat-square" alt="Training systems" align="middle"></td>
-      <td align="left" valign="middle"><a href="https://techblog.loka.com/trainium-frontier-challenge/">Trainium2</a>&nbsp;<sub>2026-12-10</sub> · <a href="https://arxiv.org/abs/2612.05885">HyperInfraRSI</a>&nbsp;<sub>2026-12-03</sub> · <a href="https://arxiv.org/abs/2611.11558">InfraRSI</a>&nbsp;<sub>2026-11-08</sub></td>
+      <td align="left" valign="middle"><a href="https://techblog.loka.com/trainium-frontier-challenge/">Trainium2</a>&nbsp;<sub>2026&#8209;12&#8209;10</sub> · <a href="https://arxiv.org/abs/2612.05885">HyperInfraRSI</a>&nbsp;<sub>2026&#8209;12&#8209;03</sub> · <a href="https://arxiv.org/abs/2611.11558">InfraRSI</a>&nbsp;<sub>2026&#8209;11&#8209;08</sub></td>
     </tr>
     <tr>
       <td align="center" valign="middle"><img src="https://img.shields.io/badge/Scaling-735C93?style=flat-square" alt="Scaling" align="middle"></td>
-      <td align="left" valign="middle"><a href="https://arxiv.org/abs/2612.36051">End-to-end scaling ladders</a>&nbsp;<sub>2026-12-22</sub> · <a href="https://marin.community/blog/2026/05/11/delphi/">Delphi</a>&nbsp;<sub>2026-05-11</sub> · <a href="https://arxiv.org/abs/2606.05186">Micro-pretraining</a>&nbsp;<sub>2026-04-27</sub> · <a href="https://arxiv.org/abs/2603.08022">CAMEL</a>&nbsp;<sub>2026-03-09</sub></td>
+      <td align="left" valign="middle"><a href="https://arxiv.org/abs/2612.36051">End-to-end&nbsp;scaling&nbsp;ladders</a>&nbsp;<sub>2026&#8209;12&#8209;22</sub> · <a href="https://marin.community/blog/2026/05/11/delphi/">Delphi</a>&nbsp;<sub>2026&#8209;05&#8209;11</sub> · <a href="https://arxiv.org/abs/2606.05186">Micro-pretraining</a>&nbsp;<sub>2026&#8209;04&#8209;27</sub> · <a href="https://arxiv.org/abs/2603.08022">CAMEL</a>&nbsp;<sub>2026&#8209;03&#8209;09</sub></td>
     </tr>
     <tr>
       <td align="center" valign="middle"><img src="https://img.shields.io/badge/Evaluation-A04448?style=flat-square" alt="Evaluation" align="middle"></td>
-      <td align="left" valign="middle"><a href="https://arxiv.org/abs/2612.23467">FalseLead</a>&nbsp;<sub>2026-12-14</sub> · <a href="https://arxiv.org/abs/2609.00077">Beneath the Diff</a>&nbsp;<sub>2026-08-31</sub> · <a href="https://metr.org/blog/2026-07-21-expenditure-horizon/">Expenditure horizon</a>&nbsp;<sub>2026-07-21</sub> · <a href="https://arxiv.org/abs/2603.24647">Agents vs. HPO</a>&nbsp;<sub>2026-03-25</sub></td>
+      <td align="left" valign="middle"><a href="https://arxiv.org/abs/2612.23467">FalseLead</a>&nbsp;<sub>2026&#8209;12&#8209;14</sub> · <a href="https://arxiv.org/abs/2609.00077">Beneath&nbsp;the&nbsp;Diff</a>&nbsp;<sub>2026&#8209;08&#8209;31</sub> · <a href="https://metr.org/blog/2026-07-21-expenditure-horizon/">Expenditure&nbsp;horizon</a>&nbsp;<sub>2026&#8209;07&#8209;21</sub> · <a href="https://arxiv.org/abs/2603.24647">Agents&nbsp;vs.&nbsp;HPO</a>&nbsp;<sub>2026&#8209;03&#8209;25</sub></td>
     </tr>
     <tr>
       <td align="center" valign="middle"><img src="https://img.shields.io/badge/Overviews-53657C?style=flat-square" alt="Overviews" align="middle"></td>
-      <td align="left" valign="middle"><a href="https://bitwjg.github.io/posts/2026-08-25-ai4ai-to-rsi.html">AI4AI → RSI (中文)</a>&nbsp;<sub>2026-08-25</sub> · <a href="https://arxiv.org/abs/2607.07663">RSI survey</a>&nbsp;<sub>2026-07-08</sub></td>
+      <td align="left" valign="middle"><a href="https://bitwjg.github.io/posts/2026-08-25-ai4ai-to-rsi.html">AI4AI&nbsp;→&nbsp;RSI&nbsp;(中文)</a>&nbsp;<sub>2026&#8209;08&#8209;25</sub> · <a href="https://arxiv.org/abs/2607.07663">RSI&nbsp;survey</a>&nbsp;<sub>2026&#8209;07&#8209;08</sub></td>
     </tr>
   </tbody>
 </table>
@@ -107,7 +107,7 @@ Start with [No Second Run](https://arxiv.org/abs/2611.10719) for a frontier trai
 
 #### December 2026
 
-| Date | Track | Title | Summary |
+| Date&nbsp;of&nbsp;entry | Track | Title | Summary |
 | :---: | :--- | :--- | :--- |
 | 2026-12-23 | Related · Data selection | [LevUCB: Data Selection with Sample-Level Semantic Exploration for Language Model Pretraining](https://arxiv.org/abs/2612.38774) | Combines document quality with a leverage score that changes as the subset grows. The selected corpus is tested in a 100B-token run with a 1.1B model. |
 | 2026-12-22 | Related · Scaling | [End-to-End Scaling Ladders via Item-Response Scaling Laws](https://arxiv.org/abs/2612.36051) | Fits a scaling ladder with 16 models across five sizes. Compares base-model bits per byte with capability estimates that can track downstream gains after SFT and RL. |
@@ -127,7 +127,7 @@ Start with [No Second Run](https://arxiv.org/abs/2611.10719) for a frontier trai
 
 #### November 2026
 
-| Date | Track | Title | Summary |
+| Date&nbsp;of&nbsp;entry | Track | Title | Summary |
 | :---: | :--- | :--- | :--- |
 | 2026-11-24 | Related · Data selection | [DAiSy: Online Data Selection by Adaptive Utility Estimation for LLM Pretraining](https://arxiv.org/abs/2611.32294) [Code](https://github.com/Olivia-fsm/daisy_official) | Updates a small predictor of document utility using gradients from ordinary training steps. The predictor can then score many more candidates than the model trains on. |
 | 2026-11-23 | Related · Evaluation | [Reading the Tea Leaves, Again: Can Large Language Models Predict Language Model Training Runs?](https://arxiv.org/abs/2611.30141) [Code](https://github.com/colinzhaoust/read-tea-leaves) | Shows forecasters the configuration and first fifth of each training curve. Its 682 runs span pretraining, fine-tuning and RL, making it possible to test early stopping decisions. |
@@ -138,7 +138,7 @@ Start with [No Second Run](https://arxiv.org/abs/2611.10719) for a frontier trai
 
 #### October 2026
 
-| Date | Track | Title | Summary |
+| Date&nbsp;of&nbsp;entry | Track | Title | Summary |
 | :---: | :--- | :--- | :--- |
 | 2026-10-27 | Related · Data mixtures | [LinMix: Data Mixing as Linear Domain Attribution](https://arxiv.org/abs/2610.37390) [ATTRIB Workshop at NeurIPS 2026](https://attrib-workshop.cc/#schedule) [Data](https://huggingface.co/collections/credible-ai/linmix) | Designs proxy mixtures to estimate how much each domain contributes to the target metric. Positive contributions identify the domains to retain in the final mixture. |
 | 2026-10-26 | Core · Benchmarks | [Auto-Research Arena: Benchmarking and Advancing Auto-Research in Language Modeling](https://arxiv.org/abs/2610.35866) [Code](https://github.com/Auto-Research-Arena/auto-research-arena) [Project](https://auto-research-arena.github.io/auto-research-arena/) | Sets nine targets in a shared pretraining environment. Candidates must first satisfy quality and resource constraints, so an agent cannot win a speed task by quietly lowering the quality target. |
@@ -155,7 +155,7 @@ Start with [No Second Run](https://arxiv.org/abs/2611.10719) for a frontier trai
 
 #### September 2026
 
-| Date | Track | Title | Summary |
+| Date&nbsp;of&nbsp;entry | Track | Title | Summary |
 | :---: | :--- | :--- | :--- |
 | 2026-09-30 | Related · Evaluation | [Forking: Sudden Overfitting Under Replay](https://arxiv.org/abs/2610.00394) [Code](https://github.com/guoshaoyang-pku/forking/tree/release) | Traces a failure found during NanoGPT autoresearch to repeated data and an n-gram memory branch. Training and validation losses split sharply at epoch boundaries. |
 | 2026-09-30 | Related · Evaluation | [What Do Zero-Data Self-Play Models Add Beyond an Off-the-Shelf Compressor? A Byte-by-Byte Test](https://doi.org/10.5281/zenodo.23058002) [Code](https://github.com/lgboim/beyond-compressor) (Zenodo preprint) | Combines predictions from six self-play model sizes with those of an existing compressor. The byte-level comparison tests how much extra information the learned predictors contribute. |
@@ -171,7 +171,7 @@ Start with [No Second Run](https://arxiv.org/abs/2611.10719) for a frontier trai
 
 #### August 2026
 
-| Date | Track | Title | Summary |
+| Date&nbsp;of&nbsp;entry | Track | Title | Summary |
 | :---: | :--- | :--- | :--- |
 | 2026-08-31 | Core · Evaluation | [Beneath the Diff: Diagnosing and Mitigating Algorithmic Mode Collapse in Code-Level Autonomous Research Loops](https://arxiv.org/abs/2609.00077) [EMNLP 2026](https://aclanthology.org/2026.emnlp-main.1029/) [Code](https://github.com/BokwaiHo/arl-mode-collapse) | Tracks code changes in a nanochat pretraining task and other experiments. Different edits can converge on the same mechanism, so the authors check whether gains persist outside the search loop. |
 | 2026-08-26 | Resource · Experiment | [Autoresearch for Data: We Gave an Agent Our GPU Cluster to Improve Our Data Mixture](https://huggingfacem4-vlm-data-autoresearch.hf.space/) (Hugging Face) | An agent searches data mixtures for a 2B vision-language model with 11,000 H100-hours. The authors hold the model, training code and evaluation fixed across trials. |
@@ -182,7 +182,7 @@ Start with [No Second Run](https://arxiv.org/abs/2611.10719) for a frontier trai
 
 #### July 2026
 
-| Date | Track | Title | Summary |
+| Date&nbsp;of&nbsp;entry | Track | Title | Summary |
 | :---: | :--- | :--- | :--- |
 | 2026-07-30 | Core · Research agents | [Rehearse: Stepping Back from the Confidence Cliff in Self-Improving Autoresearch](https://arxiv.org/abs/2607.27687) | Compares several proposed edits before paying for a training run. On nanochat, the agent consults similar past trials when deciding which change to test. |
 | 2026-07-27 | Core · Data selection | [DataOrchestra: Learning to Orchestrate Per-Example Curation of Pretraining Data](https://arxiv.org/abs/2607.24717) [Code](https://github.com/GAIR-NLP/DataOrchestra) [Model](https://huggingface.co/DataOrchestra/Orchestrator) | Refines text-processing plans after seeing their edits and trains an orchestrator to keep, drop or rewrite each chunk. The authors test the resulting data on models from 0.5B to 7B. |
@@ -200,7 +200,7 @@ Start with [No Second Run](https://arxiv.org/abs/2611.10719) for a frontier trai
 
 #### June 2026
 
-| Date | Track | Title | Summary |
+| Date&nbsp;of&nbsp;entry | Track | Title | Summary |
 | :---: | :--- | :--- | :--- |
 | 2026-06-23 | Core · Research agents | [Heuresis: Search Strategies for Autonomous AI Research Agents Across Quality, Diversity and Novelty](https://arxiv.org/abs/2606.25198) [NeurIPS 2026](https://neurips.cc/virtual/2026/poster/155111) [Code](https://github.com/a-antoniades/Heuresis) | Compares six ways to explore research ideas across pretraining, on-policy RL and unlearning. Scores solution quality, diversity and novelty separately. |
 | 2026-06-23 | Related · Data mixtures | [Holistic Data Scheduler for LLM Pre-training via Multi-Objective Reinforcement Learning](https://arxiv.org/abs/2606.24133) [Code](https://github.com/DANG-ai/LLM-Training-Holistic-Data-Schedule) | Trains a scheduler with rewards for data quality, interactions between domain losses and model weight norms. The policy adjusts the mix during pretraining. |
@@ -215,7 +215,7 @@ Start with [No Second Run](https://arxiv.org/abs/2611.10719) for a frontier trai
 
 #### May 2026
 
-| Date | Track | Title | Summary |
+| Date&nbsp;of&nbsp;entry | Track | Title | Summary |
 | :---: | :--- | :--- | :--- |
 | 2026-05-27 | Core · Research agents | [AutoScientists: Self-Organizing Agent Teams for Long-Running Scientific Experimentation](https://arxiv.org/abs/2605.28655) [NeurIPS 2026](https://neurips.cc/virtual/2026/poster/151734) [Code](https://github.com/mims-harvard/AutoScientists) | Lets agents organize their own teams and experiments. The GPT task measures how long they need to reach a target validation score in bits per byte. |
 | 2026-05-25 | Core · Research agents | [ScientistOne: Towards Human-Level Autonomous Research via Chain-of-Evidence](https://arxiv.org/abs/2605.26340) [Project](https://scientist-one.github.io/) | Links experimental claims back to evidence throughout an autonomous research project. Parameter Golf provides a language modeling test with a strict artifact limit. |
@@ -229,7 +229,7 @@ Start with [No Second Run](https://arxiv.org/abs/2611.10719) for a frontier trai
 
 #### April 2026
 
-| Date | Track | Title | Summary |
+| Date&nbsp;of&nbsp;entry | Track | Title | Summary |
 | :---: | :--- | :--- | :--- |
 | 2026-04-27 | Related · Scaling | [Staged Factorial Screening for Budget-Constrained Micro-Pretraining](https://arxiv.org/abs/2606.05186) | Uses 613 short runs and follow-up tests to study which batch size, depth and width choices transfer to longer training budgets. Rankings depend on hardware. |
 | 2026-04-21 | Resource · Analysis | [Evidence on AI R&amp;D Progress from NanoGPT](https://metr.org/notes/2026-04-21-ai-rd-nanogpt-progress/) (METR) | Examines how to measure progress on NanoGPT when the human record keeps moving. Discusses the limits of extrapolating small speedruns to frontier training. |
@@ -241,7 +241,7 @@ Start with [No Second Run](https://arxiv.org/abs/2611.10719) for a frontier trai
 
 #### March 2026
 
-| Date | Track | Title | Summary |
+| Date&nbsp;of&nbsp;entry | Track | Title | Summary |
 | :---: | :--- | :--- | :--- |
 | 2026-03-31 | Core · Research agents | [AlphaLab: Autonomous Multi-Agent Research Across Optimization Domains with Frontier LLMs](https://arxiv.org/abs/2604.08590) [Project](https://brendanhogan.github.io/alphalab-paper/) | Maintains a playbook of lessons as a strategist assigns experiments to workers. The pretraining study compares the full loop with a single attempt by the same model. |
 | 2026-03-31 | Core · Research agents | [ASI-Evolve: AI Accelerates AI](https://arxiv.org/abs/2603.29640) [Code](https://github.com/GAIR-NLP/ASI-Evolve) | Carries experimental lessons into subsequent proposals across data curation, model architecture and learning algorithms. Its pretraining experiments evolve the pipeline that selects text. |
@@ -258,7 +258,7 @@ Start with [No Second Run](https://arxiv.org/abs/2611.10719) for a frontier trai
 
 #### February 2026
 
-| Date | Track | Title | Summary |
+| Date&nbsp;of&nbsp;entry | Track | Title | Summary |
 | :---: | :--- | :--- | :--- |
 | 2026-02-22 | Related · Optimizers | [Celo2: Towards Learned Optimization Free Lunch](https://arxiv.org/abs/2602.19142) [ICLR 2026](https://iclr.cc/virtual/2026/poster/10008009) [Code](https://github.com/amoudgl/celo2) [Model](https://huggingface.co/amoudgl/celo2-base) | Meta-trains an update rule on small problems and transfers it to a 1.3B GPT pretraining run. The experiment probes how far a learned optimizer can travel across scales. |
 | 2026-02-12 | Related · Data mixtures | [Olmix: A Framework for Data Mixing Throughout LM Development](https://arxiv.org/abs/2602.12237) [ICML 2026](https://icml.cc/virtual/2026/poster/65926) [Code](https://github.com/allenai/olmix) | Studies what to do when a corpus changes after a mixture search. Olmix reuses previous proportions and recomputes the affected parts of the mixture. |
@@ -268,7 +268,7 @@ Start with [No Second Run](https://arxiv.org/abs/2611.10719) for a frontier trai
 
 #### January 2026
 
-| Date | Track | Title | Summary |
+| Date&nbsp;of&nbsp;entry | Track | Title | Summary |
 | :---: | :--- | :--- | :--- |
 | 2026-01-31 | Related · Data mixtures | [Decouple Searching from Training: Scaling Data Mixing via Model Merging for Large Language Model Pre-training](https://arxiv.org/abs/2602.00747) [ICML 2026](https://icml.cc/virtual/2026/poster/60972) [Code](https://github.com/Lucius-lsr/DeMix) | Trains a model on each component dataset and scores candidate mixtures by merging the weights. The resulting estimates guide the choice of data for a full run. |
 | 2026-01-20 | Core · Research agents | [Towards Execution-Grounded Automated AI Research](https://arxiv.org/abs/2601.14525) [ICML 2026](https://icml.cc/virtual/2026/poster/62178) [Code](https://github.com/NoviScl/Automated-AI-Researcher) | Turns pretraining into an executable research task. Agents propose, run and revise recipes against a nanoGPT baseline, and the authors examine where the search converges. |

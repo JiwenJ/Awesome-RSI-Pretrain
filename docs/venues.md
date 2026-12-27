@@ -16,27 +16,27 @@
 
 ## ACL 2026
 
-| arXiv v1 | Paper | Topic | Links |
+| arXiv&nbsp;v1&nbsp;date | Paper | Topic | Links |
 | :---: | :--- | :--- | :--- |
 | 2025-07-21 | Data Mixing Agent: Learning to Re-weight Domains for Continual Pre-training | Data mixtures | [Venue](https://aclanthology.org/2026.acl-long.427/) · [arXiv](https://arxiv.org/abs/2507.15640) |
 | 2026-04-09 | Rethinking Data Mixing from the Perspective of Large Language Models | Data mixtures | [Venue](https://aclanthology.org/2026.acl-short.28/) · [arXiv](https://arxiv.org/abs/2604.07963) |
 
 ## ATTRIB Workshop at NeurIPS 2026
 
-| arXiv v1 | Paper | Topic | Links |
+| arXiv&nbsp;v1&nbsp;date | Paper | Topic | Links |
 | :---: | :--- | :--- | :--- |
 | 2026-10-27 | LinMix: Data Mixing as Linear Domain Attribution | Data mixtures | [Venue](https://attrib-workshop.cc/#schedule) · [arXiv](https://arxiv.org/abs/2610.37390) |
 
 ## BabyLM Workshop 2026
 
-| arXiv v1 | Paper | Topic | Links |
+| arXiv&nbsp;v1&nbsp;date | Paper | Topic | Links |
 | :---: | :--- | :--- | :--- |
 | — | Learning from Correction: Data-Efficient Language Model Training Through Adaptive Teacher-Model Feedback | Synthetic data | [Venue](https://aclanthology.org/2026.babylm-main.55/) · [Code](https://github.com/dcgaines/babylm-2026) |
 | 2026-07-01 | Parameter Golf: What Really Works? | Evaluation | [Venue](https://aclanthology.org/2026.babylm-main.11/) · [arXiv](https://arxiv.org/abs/2607.01517) · [Code](https://github.com/PMP56/pmgolf-analysis) |
 
 ## EMNLP 2026
 
-| arXiv v1 | Paper | Topic | Links |
+| arXiv&nbsp;v1&nbsp;date | Paper | Topic | Links |
 | :---: | :--- | :--- | :--- |
 | 2026-08-31 | Beneath the Diff: Diagnosing and Mitigating Algorithmic Mode Collapse in Code-Level Autonomous Research Loops | Evaluation | [Venue](https://aclanthology.org/2026.emnlp-main.1029/) · [arXiv](https://arxiv.org/abs/2609.00077) · [Code](https://github.com/BokwaiHo/arl-mode-collapse) |
 | 2026-03-30 | OptiMer: Optimal Distribution Vector Merging Is Better than Data Mixing for Continual Pre-Training | Data mixtures | [Venue](https://aclanthology.org/2026.emnlp-main.1090/) · [arXiv](https://arxiv.org/abs/2603.28858) · [Code](https://github.com/nict-astrec-att/optimer) |
@@ -44,13 +44,13 @@
 
 ## EMNLP 2026 Findings
 
-| arXiv v1 | Paper | Topic | Links |
+| arXiv&nbsp;v1&nbsp;date | Paper | Topic | Links |
 | :---: | :--- | :--- | :--- |
 | 2026-09-17 | AutoData: Agentic Search for Pre-training Data Selection | Data selection | [Venue](https://aclanthology.org/2026.findings-emnlp.2131/) · [arXiv](https://arxiv.org/abs/2609.19754) · [Code](https://github.com/WecoAI/AutoData) |
 
 ## ICLR 2026
 
-| arXiv v1 | Paper | Topic | Links |
+| arXiv&nbsp;v1&nbsp;date | Paper | Topic | Links |
 | :---: | :--- | :--- | :--- |
 | 2026-06-12 | Fast Data Mixture Optimization via Gradient Descent | Data mixtures | [Venue](https://iclr.cc/virtual/2026/poster/10011433) · [arXiv](https://arxiv.org/abs/2606.14971) · [Code](https://github.com/hrtan/fastmix) |
 | 2026-04-19 | Rethinking Data Curation in LLM Training: Online Reweighting Offers Better Generalization than Offline Methods | Data selection | [Venue](https://iclr.cc/virtual/2026/poster/10009246) · [arXiv](https://arxiv.org/abs/2605.05227) · [Code](https://github.com/Ryan0v0/ADAPT) |
@@ -60,7 +60,7 @@
 
 ## ICML 2026
 
-| arXiv v1 | Paper | Topic | Links |
+| arXiv&nbsp;v1&nbsp;date | Paper | Topic | Links |
 | :---: | :--- | :--- | :--- |
 | 2025-05-29 | AC-ODM: Actor–Critic Online Data Mixing for Sample-Efficient LLM Pretraining | Data mixtures | [Venue](https://icml.cc/virtual/2026/poster/66561) · [arXiv](https://arxiv.org/abs/2505.23878) · [Code](https://github.com/DANG-ai/AC-ODM) |
 | 2025-10-07 | BLISS: A Lightweight Bilevel Influence Scoring Method for Data Selection in Language Model Pretraining | Data selection | [Venue](https://icml.cc/virtual/2026/poster/62884) · [arXiv](https://arxiv.org/abs/2510.06048) · [Code](https://github.com/MingruiLiu-ML-Lab/BLISS-Bilevel-Data-Selection) |
@@ -72,13 +72,13 @@
 
 ## IJCNLP-AACL 2026 Findings
 
-| arXiv v1 | Paper | Topic | Links |
+| arXiv&nbsp;v1&nbsp;date | Paper | Topic | Links |
 | :---: | :--- | :--- | :--- |
 | 2026-06-17 | RegMix-D: Dynamic Data Mixing via Proxy Training Trajectories | Data mixtures | [Venue](https://aclanthology.org/2026.findings-aacl.84/) · [arXiv](https://arxiv.org/abs/2606.18663) |
 
 ## NeurIPS 2026
 
-| arXiv v1 | Paper | Topic | Links |
+| arXiv&nbsp;v1&nbsp;date | Paper | Topic | Links |
 | :---: | :--- | :--- | :--- |
 | — | Towards Optimal Pre-training Data Mixtures for Empowering Reinforcement Learning in LLMs | Data mixtures | [Venue](https://neurips.cc/virtual/2026/poster/152676) |
 | 2026-09-26 | Towards Scalable Data Diversification for Language Model Pretraining via Leverage Score Sampling | Data selection | [Venue](https://neurips.cc/virtual/2026/poster/150922) · [arXiv](https://arxiv.org/abs/2609.32484) · [Code](https://github.com/mazailin/LevDataDiversity) |
