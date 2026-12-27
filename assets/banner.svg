@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-labelledby="title desc">
+  <title id="title">Awesome RSI Pretrain</title>
+  <desc id="desc">Recursive self-improvement in language model pretraining. An agent proposes an edit, runs a training experiment, and measures the result. The evidence guides the next proposal.</desc>
+  <defs>
+    <marker id="blue" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M2 1.5 8 5 2 8.5" fill="none" stroke="#3D6FB6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="teal" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M2 1.5 8 5 2 8.5" fill="none" stroke="#0E7C7B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="1278" height="318" rx="14" fill="#F6F8FB" stroke="#E3E8EF" stroke-width="2"/>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <g fill="#798AA2" font-size="12" font-weight="600" letter-spacing="2.3">
+      <text x="66" y="73">A CURATED RESEARCH COLLECTION</text>
+      <text x="698" y="73">THE EXPERIMENT LOOP</text>
+    </g>
+    <text x="63" y="148" fill="#1B2A41" font-family="Charter, 'Bitstream Charter', Georgia, serif" font-size="52" font-weight="600">Awesome RSI Pretrain</text>
+    <g fill="#52627A" font-size="21">
+      <text x="67" y="193">Recursive Self-Improvement</text>
+      <text x="67" y="224">in Language Model Pretraining</text>
+    </g>
+    <path d="M 68 252 H 114" stroke="#0E7C7B" stroke-width="3" stroke-linecap="round"/>
+    <text x="130" y="257" fill="#71839A" font-size="14" letter-spacing=".4">Data · Architectures · Optimizers · Evaluation</text>
+    <path d="M 646 62 V 258" stroke="#DFE6EF" stroke-width="1.5"/>
+    <g fill="#FFFFFF" stroke="#D4DFEC" stroke-width="1.5">
+      <rect x="698" y="111" width="144" height="84" rx="12"/>
+      <rect x="884" y="111" width="144" height="84" rx="12" stroke="#3D6FB6" stroke-width="1.9"/>
+      <rect x="1070" y="111" width="144" height="84" rx="12"/>
+    </g>
+    <rect x="884" y="112" width="5" height="82" rx="2.5" fill="#3D6FB6"/>
+    <g text-anchor="middle" fill="#1B2A41" font-size="19" font-weight="600">
+      <text x="770" y="148">Propose</text>
+      <text x="956" y="148">Train</text>
+      <text x="1142" y="148">Measure</text>
+    </g>
+    <g text-anchor="middle" fill="#52627A" font-size="15">
+      <text x="770" y="173">Recipe edit</text>
+      <text x="956" y="173">Fixed budget</text>
+      <text x="1142" y="173">Validation loss</text>
+    </g>
+    <g fill="none" stroke="#3D6FB6" stroke-linecap="round" stroke-width="2.2" marker-end="url(#blue)">
+      <path d="M849 153 H875"/>
+      <path d="M1035 153 H1061"/>
+    </g>
+    <path d="M1142 196 V222 Q1142 245 1119 245 H793 Q770 245 770 222 V202" fill="none" stroke="#0E7C7B" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#teal)"/>
+    <rect x="866" y="230" width="180" height="30" rx="15" fill="#F6F8FB"/>
+    <text x="956" y="250" fill="#0E7C7B" font-size="15" text-anchor="middle" font-weight="600">Revise the next trial</text>
+  </g>
+</svg>
